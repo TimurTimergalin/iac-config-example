@@ -1,0 +1,7 @@
+image:
+  repository: cr.yandex/crp6p6svg719ckmlmh0j/web
+  tag: sha-d1346a1
+  pullPolicy: IfNotPresent
+pullSecret: ycr
+service:
+  nodePort: 30080
